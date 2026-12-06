@@ -47,32 +47,32 @@ NEXT_PUBLIC_API_URL=https://dummyjson.com
 Other scripts:
 
 ```bash
-npm run build   # production build
-npm start       # run the production build
-npm run lint    # eslint
+npm run build   # production build
+npm start       # run the production build
+npm run lint    # eslint
 ```
 
 ## Project structure
 
 ```
 src/
-  app/
-    (dashboard)/        protected route group: overview, analytics, orders, users, users/[id]
-    login/              sign in page
-    register/           register page
-    dev/                developer notes
-    layout.tsx          root layout, fonts, Redux provider, toaster
-  components/
-    auth/               AuthGuard, LoginForm, RegisterForm
-    crud/               ResourceManager, EntityForm, field types
-    customizeComponents/  the UI kit
-    charts/             BarChart
-    layout/             DashboardShell, Sidebar, PageHeader, ThemeToggle
-    *.tsx               page content: OverviewContent, AnalyticsContent, OrdersManager,
-                        OrdersTable, UsersManager, UserDetails, StatGrid, StoreProvider
-  hooks/                useRequester, useErrorHandler, useOrders
-  lib/                  api (requester, endpoints, types), auth, orders, users, theme
-  store/                Redux store, authSlice, typed hooks
+  app/
+    (dashboard)/        protected route group: overview, analytics, orders, users, users/[id]
+    login/              sign in page
+    register/           register page
+    dev/                developer notes
+    layout.tsx          root layout, fonts, Redux provider, toaster
+  components/
+    auth/               AuthGuard, LoginForm, RegisterForm
+    crud/               ResourceManager, EntityForm, field types
+    customizeComponents/  the UI kit
+    charts/             BarChart
+    layout/             DashboardShell, Sidebar, PageHeader, ThemeToggle
+    *.tsx               page content: OverviewContent, AnalyticsContent, OrdersManager,
+                        OrdersTable, UsersManager, UserDetails, StatGrid, StoreProvider
+  hooks/                useRequester, useErrorHandler, useOrders
+  lib/                  api (requester, endpoints, types), auth, orders, users, theme
+  store/                Redux store, authSlice, typed hooks
 ```
 
 ## Data source and limitations
